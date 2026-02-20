@@ -1,0 +1,33 @@
+body {
+    font-family: sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 20px;
+}
+
+.content {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+section {
+    margin-bottom: 20px;
+}
+
+h1 {
+    margin-bottom: 10px;
+}
+
+h2 {
+    margin-top: 20px;
+}
+
+code {
+    background-color: #eee;
+    padding: 2px 5px;
+}
+
+
+ul {
+    padding-left: 20px;
+}
